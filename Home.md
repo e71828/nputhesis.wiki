@@ -4,6 +4,8 @@ Welcome to the nputhesis wiki!
 “LaTeX 写作是一个用编程语言表达思想的具有创造性的过程，而非一个机械的填表行为。”  
 避免互相折磨，以及自我折磨。如果你想填表，那就去MS家吧。
 
+`ucasthesis 知识小站` : [有困难，找组织](https://github.com/mohuangrui/ucasthesis/wiki#ucasthesis-%E7%9F%A5%E8%AF%86%E5%B0%8F%E7%AB%99)
+
 ## 页眉页脚
 ### 页码居中
 ```tex
