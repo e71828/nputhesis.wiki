@@ -26,6 +26,7 @@
 ```
 来自 [知乎](https://www.zhihu.com/question/58456658/answer/157120688)
 
+* 例二
 ```tex
 \documentclass{article}
 \usepackage[hscale=0.9]{geometry}
@@ -45,3 +46,40 @@
 ```
 `AutoFakeBold=2.5` 合适吧？
 来自 [@muzimuzhi](https://github.com/mohuangrui/ucasthesis/issues/195#issuecomment-541134210)
+
+## mathbb
+```tex
+\AtBeginDocument{%
+  \let\mathbb\relax
+  \DeclareMathAlphabet{\mathbb}{U}{msb}{m}{n}%
+}
+```
+由上，仍可以 `symbb` 来使用 Unicode特性。
+或者
+```tex
+\setmathfont[range=\mathbb]{TeXGyrePagellaMath-Regular}
+```
+
+## 西文字库缺失
+```tex
+\setmathrm{XITSMath-Regular}[
+  Extension    = .otf,
+  ItalicFont     = Asana-Math,
+  BoldFont     = XITSMath-Bold,
+  Ligatures=TeX,
+  StylisticSet = 1,
+]
+```
+
+## 数学
+```tex
+/usepackage{upgreek}
+/mathrm{d}/;
+```
+```tex
+\,	%3/18 of \quad (= 3 mu)
+\:	%4/18 of \quad (= 4 mu)
+\;	%5/18 of \quad (= 5 mu)
+\!	%-3/18 of \quad (= -3 mu)
+```
+直立 间距 控制
